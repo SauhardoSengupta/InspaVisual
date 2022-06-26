@@ -10,6 +10,12 @@
   },
   "rules": {
     "eol-last": "off",
-    "object-curly-spacing": "off"
+    "object-curly-spacing": "off",
+    "indent": "off",
+    "comma-dangle": "off",
+    "linebreak-style":[
+      "windows",
+      "error"
+    ]
   }
 }
